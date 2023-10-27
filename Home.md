@@ -3,6 +3,7 @@
 # Project Document
 
 * [[Vision Statement]]
+* [[User Stories]]
 * [[Requirements]]
 * [[Development Plan]]
 * [[Iteration 1 Plan]]
