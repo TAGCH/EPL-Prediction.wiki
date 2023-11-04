@@ -1,7 +1,6 @@
-# **Coding Convention Rules for this Project**
-This wiki page contain a coding standard for this project.
+**This wiki page contain a coding standard for this project.**
 
-# Names
+## Names
 * variable: lower_case_with_underscore or UPPER_CASE_WITH_UNDERSCORE
 * class name: CamelCase
 * Always use a meaningful name for variable, method and class.
@@ -23,10 +22,10 @@ This wiki page contain a coding standard for this project.
   print(balance_in_usd)
   ``````
 
-# **Documentation in Comments**
+## **Documentation in Comments**
 
 We will follow ISP style, which is similar to sphinx style, but use type hints for parameter instead.
-## Docstring example
+### Docstring example
 ```
 def average(values: Collection[float|int]) -> float:
     """Compute the arithmetic average of a collection of values.
@@ -36,7 +35,7 @@ def average(values: Collection[float|int]) -> float:
     :raises ValueError: if collection is empty or contains invalid values
     """
 ```
-## Module and Class example
+### Module and Class example
 ```
 """A bank account that performs deposits and withdrawals."""
 from re import split
@@ -59,7 +58,7 @@ class BankAccount:
     """
 ```
 
-# **Style checker**
+## **Style checker**
 ```
 1. PyLint : checking code according to PEP8
 2. Flake8 : is coding style for Django Framework
