@@ -1,4 +1,4 @@
-**Welcome to the [E-Predict Leauge191](https://github.com/TAGCH/E-Predict_League191) wiki!**
+**Welcome to the [EPL Prediction](https://github.com/TAGCH/E-Predict_League191) wiki!**
 
 # Project Document
 
