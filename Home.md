@@ -5,6 +5,7 @@
 * [[Vision Statement]]
 * [[User Stories]]
 * [[Requirements]]
+* [[Coding Standard Guideline]]
 * [[Development Plan]]
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
