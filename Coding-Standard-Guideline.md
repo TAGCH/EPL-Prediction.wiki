@@ -1,7 +1,7 @@
 **This wiki page contain a coding standard for this project.**
 
 ## Names
-* variable: lower_case_with_underscore or UPPER_CASE_WITH_UNDERSCORE
+* variable: snake_case(lower_case_with_underscore) or UPPER_CASE_WITH_UNDERSCORE
 * class name: CamelCase
 * Always use a meaningful name for variable, method and class.
 * In case there is a need for magic number in the code, create a variable for that number with it purposed name.<br><br>
