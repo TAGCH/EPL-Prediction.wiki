@@ -1,4 +1,4 @@
- **Spreadsheet :** [E-Predict Leauge191 User Stories Spreadsheet](https://docs.google.com/spreadsheets/d/1XCc-mZUSX0OFa5l1pvH0fdSGuDjlaCHafWLGpgJu6-0/edit?usp=sharing)
+ **Spreadsheet :** [EPL Prediction User Stories Spreadsheet](https://docs.google.com/spreadsheets/d/1XCc-mZUSX0OFa5l1pvH0fdSGuDjlaCHafWLGpgJu6-0/edit?usp=sharing)
 | Title  | User Stories      | Acceptance Criteria | Priority | Estimate  |
 |--------|-------------------|---------------------|:--------:|:---------:|
 |   Authentication System  | As a predictor,<br>I want to have my own account<br>so that I can use all features of the web. | Given audience using the website<br>When they Enters thier informations , name , password , address etc<br>Then the user account with their username and password for signing in is added to the website. |M|2|
