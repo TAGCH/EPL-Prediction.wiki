@@ -1,5 +1,10 @@
 ## Goal
 Implement the basic needs for the project
+- Start a Django project
+- Create a Database for application
+- Implement UML diagram, Domain
+- Implement an authorization to the application
+
 ## Features
 - Authorization (login & registration system)
 - Database
