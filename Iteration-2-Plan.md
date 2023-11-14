@@ -1,5 +1,5 @@
 ## Goal
-implement the basic needs for the project
+Implement the basic needs for the project
 ## Features
 - Authorization (login & registration system)
 - Database
