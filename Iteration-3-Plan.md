@@ -9,7 +9,7 @@
 
 ## Milestone
 - Implement optional features if possible.
-- Improve structure, if needed and possible.
+- Improve structure if needed and possible.
 - Finished Authorization system
 
 ## Tasks
