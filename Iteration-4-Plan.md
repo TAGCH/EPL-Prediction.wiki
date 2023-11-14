@@ -4,7 +4,7 @@
 - Bug fixing
 
 ## Features
-additionals
+Additionals
 - Team detail
 - Player information
 - Radar graph
