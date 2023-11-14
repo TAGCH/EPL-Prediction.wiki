@@ -5,13 +5,13 @@
 
 ## Features
 additionals
-- team detail
-- player information
-- radar graph
+- Team detail
+- Player information
+- Radar graph
 
 ## Milestone
 - All document are well written
-- finished each sites page both template and backend logic
+- Finished each sites page both template and backend logic
 - Eliminate bug found by testing
 
 ## Tasks
